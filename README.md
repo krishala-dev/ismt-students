@@ -1,4 +1,5 @@
 # ismt-students
 
-1 Tara Prasad Gurung.
-2 Swikar Rai Bhat.
+1 Tara Prasad Gurung
+2 Kushal Kadel
+10 Saksham Kunwar
